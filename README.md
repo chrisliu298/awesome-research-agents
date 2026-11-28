@@ -190,6 +190,7 @@ Tags are conservative and used for within-section ordering (CLI-native → CLI-c
 - [Toward Autonomous Long-Horizon Engineering for ML Research](https://arxiv.org/abs/2604.13018) *(2026, [adjacent])* — Long-horizon ML-research engineering system for multi-step autonomous research orchestration.
 - [AutoSOTA](https://arxiv.org/abs/2604.05550) *(2026, [adjacent])* — End-to-end automated research system for searching state-of-the-art AI model designs.
 - [CORAL](https://arxiv.org/abs/2604.01658) *(2026, [adjacent])* — Autonomous multi-agent evolution framework for open-ended discovery workflows.
+- [AutoResearch](https://autoresearch.me) *(2026, [adjacent])* — Hosted end-to-end autonomous research system that goes from literature and testable ideas through model code, GPU experiments, and a frozen protocol to a paper with references, editable LaTeX, and code. Private beta; administrator approval required. Distinct from karpathy/autoresearch. [Docs](https://autoresearch.me/en/).
 
 ## Manuscript, Figure, Reproduction, and Paper-to-Agent Systems
 
